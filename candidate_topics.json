@@ -1,0 +1,83 @@
+{
+  "model": "gemini-3.5-flash",
+  "total_topics": 7,
+  "topics": [
+    {
+      "topic": "RAG Pipelines & Vector Search Implementation",
+      "competency": "Retrieval-Augmented Generation & Search Infrastructure",
+      "goal": "Assess the candidate's hands-on experience building production RAG systems, selecting vector databases, and configuring hybrid or semantic search.",
+      "resume_jd_connection": "The JD requires experience with production RAG pipelines and vector databases. The candidate built RAG platforms for support intelligence and legal contract processing using tools like Qdrant and Azure AI Search.",
+      "surface_level_focus": [
+        "High-level RAG pipeline architecture used in past enterprise projects",
+        "Experience selecting and indexing vector databases (Qdrant, Azure AI Search)",
+        "Practical understanding of semantic vs. hybrid search and reranking techniques"
+      ]
+    },
+    {
+      "topic": "Multi-Agent Systems & Workflow Orchestration",
+      "competency": "Agentic AI & System Architecture",
+      "goal": "Verify the candidate's practical involvement in designing multi-agent workflows and orchestrating tool usage across enterprise systems.",
+      "resume_jd_connection": "The JD highlights multi-agent systems as a key requirement. The candidate built an Enterprise Multi-Agent Knowledge Platform for JIRA/Aha and a personal LangGraph Text-to-SQL agentic system.",
+      "surface_level_focus": [
+        "Role definition and division of labor between specialized agents in past projects",
+        "Frameworks used (e.g., LangGraph) for state management and agent orchestration",
+        "High-level approach to intent classification and routing requests to proper agents"
+      ]
+    },
+    {
+      "topic": "LLM Fine-Tuning (LoRA / QLoRA)",
+      "competency": "LLM Customization & Parameter-Efficient Tuning",
+      "goal": "Understand the candidate's direct contribution to model fine-tuning and parameter-efficient techniques.",
+      "resume_jd_connection": "The JD mentions model fine-tuning (LoRA/QLoRA). The candidate fine-tuned and deployed Qwen 8B for survey ticket classification.",
+      "surface_level_focus": [
+        "Dataset preparation and annotation workflow for fine-tuning tasks",
+        "Overview of PEFT/LoRA techniques applied to open-source models like Qwen 8B",
+        "Metrics used to evaluate model accuracy improvements post-tuning"
+      ]
+    },
+    {
+      "topic": "Python Backend Development with FastAPI",
+      "competency": "Backend Software Engineering",
+      "goal": "Confirm the candidate's ability to develop robust, scalable Python backend microservices to support AI workloads.",
+      "resume_jd_connection": "The JD requires building scalable Python backend services with FastAPI. The candidate used FastAPI for backend APIs and agentic Text-to-SQL services.",
+      "surface_level_focus": [
+        "Structuring FastAPI microservices for AI and RAG pipeline endpoints",
+        "Handling asynchronous execution and latency challenges in AI APIs",
+        "Connecting FastAPI backend services to database systems and enterprise platforms"
+      ]
+    },
+    {
+      "topic": "LLM Evaluation, Observability & MLOps",
+      "competency": "MLOps & Quality Assurance",
+      "goal": "Check the candidate's familiarity with monitoring LLM behavior, tracking experiments, and ensuring output quality in production.",
+      "resume_jd_connection": "The JD explicitly asks for experience with evaluation and observability tools like MLflow and Langfuse, both of which are listed in the candidate's skill set.",
+      "surface_level_focus": [
+        "Using observability tools (e.g., Langfuse) to trace and debug LLM calls",
+        "Methods used to evaluate output faithfulness and relevance in RAG applications",
+        "Tracking experiment iterations and model versions using MLflow"
+      ]
+    },
+    {
+      "topic": "Cloud AI Platforms & Deployment Infrastructure",
+      "competency": "Cloud AI Systems & DevOps",
+      "goal": "Gauge the candidate's experience deploying and managing AI applications on enterprise cloud infrastructure.",
+      "resume_jd_connection": "The JD lists AWS Bedrock and Azure OpenAI. The candidate holds Microsoft Azure AI Engineer Associate and Databricks certifications.",
+      "surface_level_focus": [
+        "Experience integrating Azure OpenAI or AWS Bedrock APIs into applications",
+        "Containerizing Python/AI services using Docker for production deployment",
+        "Managing API rate limits, token throughput, and enterprise cloud resource access"
+      ]
+    },
+    {
+      "topic": "AI System Reliability & Output Guardrails",
+      "competency": "AI Safety & Output Validation",
+      "goal": "Evaluate surface-level knowledge of maintaining AI reliability, output formatting, and safety in customer-facing applications.",
+      "resume_jd_connection": "The JD calls for production-grade LLM applications. The candidate explicitly lists AI Guardrails and Function Calling under Generative AI skills.",
+      "surface_level_focus": [
+        "Techniques used to enforce structured outputs (e.g., JSON schema, Pydantic)",
+        "Implementation of basic AI guardrails for intent filtering and hallucination reduction",
+        "Fallback mechanisms when an LLM tool call or generation fails"
+      ]
+    }
+  ]
+}

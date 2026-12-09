@@ -1,0 +1,26 @@
+{
+  "sample_rate": 24000,
+  "encoding": "pcm_s16le",
+  "channels": 1,
+  "text_to_pcm": {
+    "Got it.": "filler_got_it.pcm",
+    "Makes sense.": "filler_makes_sense.pcm",
+    "Okay, I see.": "filler_okay_i_see.pcm",
+    "Alright, thank you.": "filler_alright_thank_you.pcm",
+    "Understood.": "filler_understood.pcm",
+    "Right, noted.": "filler_right_noted.pcm",
+    "Thanks for sharing that.": "filler_thanks_for_sharing.pcm",
+    "Okay, gotcha.": "filler_okay_gotcha.pcm",
+    "Sure, that's clear.": "filler_sure_thats_clear.pcm",
+    "I'm facing a brief technical issue — could you please give me just a moment?": "retry_hold.pcm",
+    "I'm sorry, we're facing some technical difficulties right now, so we'll need to end this interview here. Our Talent Acquisition team will reach out to reschedule your interview for another time. Thank you for your patience!": "fatal_tech_difficulty.pcm",
+    "Of course. Thank you for your time today — we appreciate you speaking with us. Our Talent Acquisition team will reach out to you via email with the next steps. We wish you all the best, and have a great day!": "end_interview.pcm",
+    "I noticed something inappropriate in what was said, so we will need to end the interview here. Our Talent Acquisition team will contact you regarding next steps.": "unsafe_or_abusive.pcm",
+    "Sure. Take your time.": "request_more_time.pcm",
+    "Pausing or resuming the interview is not allowed, as this session needs to be completed in one sitting. If you'd like, we can end the interview now, and you can reach out to our Talent Acquisition team for any clarification.": "pause_or_resume.pcm",
+    "This interview can only be conducted in English, so other language or speech preference requests cannot be accommodated. If you'd like, we can end the interview now and you can speak with our Talent Acquisition team.": "language_preference.pcm",
+    "It sounds like you're experiencing an audio or technical issue. Please let me know if you'd like to end the interview now so you can reschedule.": "audio_issue.pcm",
+    "Your voice was a little unclear, could you please repeat that again?": "unclear.pcm",
+    "Thank you for your time today. That concludes all our screening topics, and our team will be in touch with next steps.": "interview_completed.pcm"
+  }
+}

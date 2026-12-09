@@ -1,0 +1,12 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+conversation_state.json
+master_state.json
+introduction_state.json
+sim_logs/
+sim_logs_20/
+e2e_simulation_log.*
+.DS_Store
